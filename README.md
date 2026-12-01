@@ -1,4 +1,6 @@
-# Tiny Vulnerability Platform
+# tinyvulnet - The Tiny Vulnerability Platform
+
+tinyvulnet, or "The Tiny Vulnerability Platform" is a minimalist tracker for security findings, built as an option for small security teams, pentesters and the managers who decide what gets fixed. It exists because most vulnerability tools are bloated, expensive or cloud-locked, while small teams only need a simple way to submit findings, triage them, assign deadlines and track every fix to the end. 
 
 Self-hosted, black-themed vulnerability tracker. Node.js + Express, SQLite (WAL), vanilla JS, Basecoat CSS, Chart.js.
 
@@ -32,8 +34,10 @@ Endpoints: `GET/POST /api/vulns`, `GET/PUT /api/vulns/:id`, `POST /api/vulns/:id
 `server.js` routes, state machine and auth · `db.js` schema · `public/` frontend · `uploads/` evidence images.
 Put it behind HTTPS in production (cookies are `httpOnly` + `SameSite=Strict`).
 
-## v4 notes
+### v4 notes
 - **Assets** (admin only): catalog of anything that can have vulnerabilities (web app, API, cloud instance, network segment...). Regulars must pick an asset when submitting. Existing vulnerabilities created before v4 simply show no asset.
 - **Migration**: new tables/columns (`assets`, `vulns.asset_id`, `evidence_files.kind`, `users.tutorial_seen`) are added automatically at start-up by `db.js`; no manual step.
 - Uploaded images are now stored with a file extension and served inline (open in a new tab). Images stored by older versions are served as PNG-typed so they also open inline.
 - Pasted images work in the evidence field (create and edit) and in the "Fixed" justification. Light/dark toggle is in the header and remembered per browser.
+
+A user manual is on its way!
