@@ -1,4 +1,4 @@
-# tinyvulnet - The Tiny Vulnerability Platform
+# Tiny Vulnerability Management Platform
 
 tinyvulnet, or "The Tiny Vulnerability Platform" is a minimalist tracker for security findings, built as an option for small security teams, pentesters and the managers who decide what gets fixed. It exists because most vulnerability tools are bloated, expensive or cloud-locked, while small teams only need a simple way to submit findings, triage them, assign deadlines and track every fix to the end. 
 
